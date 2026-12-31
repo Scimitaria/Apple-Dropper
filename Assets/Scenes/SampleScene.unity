@@ -1029,7 +1029,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6059196ab679745f0b2cb6def2a0d029, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Basket
-  speed: 5
 --- !u!1 &1726363710
 GameObject:
   m_ObjectHideFlags: 0
